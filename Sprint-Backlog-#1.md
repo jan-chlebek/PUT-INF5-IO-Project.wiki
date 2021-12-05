@@ -1,4 +1,4 @@
-| Element rejestru produktu                         | Zadania                                    | Pracochłonność                   | Punktowanie DoD |
+| Element rejestru produktu                         | Zadania                                    | Pracochłonność                   | Punktowanie |
 | ------------------------------------------------- | ------------------------------------------ | -------------------------------- | --------------- |
 |Kod jest pod kontrolą systemu zarządzania wersjami (Github) i prowadzący ma do niego dostęp| DONE |3h| 20 |
 | ^ |Utworzenie repozytorium i stworzenie mastera|0.5h| - |
