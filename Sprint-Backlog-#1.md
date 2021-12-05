@@ -10,4 +10,8 @@
 |Dokumentacja generuje się w sposób automatyczny podczas budowy oprogramowania| TODO | ? | 10 |
 | Przynajmniej 1 klasa / interfejs posiada pełną dokumentację techniczną* (javadoc, itp.) | TODO | ? | 10 |
 | Podczas implementacji wykorzystano sugerowany wzorzec projektowy -  wzorzec strategii dla poszczególnych algorytmów sortowania i zbierania czasu wykonania.| TODO | ? | 40 |
+| Inkrement zawiera implementację elelementów rejestru produktu o wartości 2 BV| TODO | ? | 50|
+| Wprowadzono rejestr produktu do narzędzia zarządzania (np. Trello) | DONE | 0.5h | 20|
+| Przeniesiono do rejestru sprintu elementy rej. produktu, które mają być zrealizowane w sprincie | DONE | 0h | 10|
+| Dodano zadania do poszczególnych elementów rej. produktu realizowanych w sprincie| DONE | 0h | 30|
 | - | - | - | - |
