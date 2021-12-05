@@ -11,9 +11,8 @@
 | Przynajmniej 1 klasa / interfejs posiada pełną dokumentację techniczną* (javadoc, itp.) | TODO | ? | 10 |
 | Podczas implementacji wykorzystano sugerowany wzorzec projektowy -  wzorzec strategii dla poszczególnych algorytmów sortowania i zbierania czasu wykonania.| TODO | ? | 40 |
 | Inkrement zawiera implementację elelementów rejestru produktu o wartości 2 BV| TODO | ? | 50|
-| ^ | Obsługa REST | TODO | 2h | 1BV |
-| ^ | Obsługa prostych sortowań | TODO | 6h | 1,5BV |
-
+| ^ TODO | Obsługa REST | 2h | 1BV |
+| ^ TODO | Obsługa prostych sortowań | 6h | 1,5BV |
 | Wprowadzono rejestr produktu do narzędzia zarządzania (np. Trello) | DONE | 0.5h | 20|
 | Przeniesiono do rejestru sprintu elementy rej. produktu, które mają być zrealizowane w sprincie | DONE | 0h | 10|
 | Dodano zadania do poszczególnych elementów rej. produktu realizowanych w sprincie| DONE | 0h | 30|
