@@ -8,7 +8,7 @@
 |Aplikacja buduje się w sposób automatyczny (kompilacja, stworzenie paczki do dystrybucji - np. jar)| DONE | 0.5h | 30|
 |#2 Skonfigurowano środowisko ciągłej integracji i prowadzący ma do niego dostęp (serwer CI reaguje na zmiany w repozytorium kodu i uruchamia proces budowania)| DONE | 0.5h | 30 |
 |#3 Dokumentacja generuje się w sposób automatyczny podczas budowy oprogramowania| DONE | 0.5h | 10 |
-|#4 Przynajmniej 1 klasa / interfejs posiada pełną dokumentację techniczną* (javadoc, itp.) | DONE | 0.5h | 10 |
+|#4 Przynajmniej 1 klasa / interfejs posiada pełną dokumentację techniczną* (javadoc, itp.) | DONE | 0.5h | 40 |
 | Podczas implementacji wykorzystano sugerowany wzorzec projektowy -  wzorzec strategii dla poszczególnych algorytmów sortowania i zbierania czasu wykonania.| DONE | 3h | 40 |
 | Inkrement zawiera implementację elelementów rejestru produktu o wartości 2 (4) BV| DONE | 1h | 50(80)|
 | ^ DONE | #5 Obsługa REST | 3h | 1BV |
