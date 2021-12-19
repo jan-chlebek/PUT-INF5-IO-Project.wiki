@@ -13,6 +13,9 @@
 | Inkrement zawiera implementację elelementów rejestru produktu o wartości 2 (4) BV| DONE | 1h | 50(80)|
 | ^ DONE | #5 Obsługa REST | 3h | 1BV |
 | ^ DONE | Obsługa prostych sortowań | 8h | 1,5BV |
+| ^ DONE | Jako użytkownik mogę podać liczbę iteracji, po których metoda sortowania zakończy działanie i zwróci aktualny wynik.| 0.5h | 1BV |
+| ^ DONE | Jako użytkownik mogę wybrać porządek sortowania zbioru danych (malejący lub rosnący). | 0.5h | 1BV |
+| ^ DONE | Jako użytkownik mogę wymusić automatyczne wybranie algorytmu sortującego najbardziej pasującego do charakteru przesłanych danych wejściowych. | 0.5h | 1BV |
 | Wprowadzono rejestr produktu do narzędzia zarządzania (np. Trello) | DONE | 0.5h | 20|
 | Przeniesiono do rejestru sprintu elementy rej. produktu, które mają być zrealizowane w sprincie | DONE | 0h | 10|
 | Dodano zadania do poszczególnych elementów rej. produktu realizowanych w sprincie| DONE | 0h | 30|
