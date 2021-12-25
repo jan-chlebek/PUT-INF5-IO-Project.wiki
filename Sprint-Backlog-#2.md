@@ -5,7 +5,7 @@
 | Stworzono min. 2 klasę testującą i 10 metod testujących | TODO | Xh | 30 |
 | Stworzono min. 2 klasę testującą i 20 metod testujących | TODO (opt) | Xh | 20 |
 | Przetestowano przynajmniej 1 wywołań metod z zewnętrznych klas za pomocą mock objectów | TODO | Xh | 40 |
-| Inkrement zawiera implementację elelementów rejestru produktu o wartości 7 BV - Jako użytkownik mogę posortować zbiór danych w postaci listy obiektów za pomocą konkretnych algorytmów sortujących, porównując ich czasy wykonania. Algorytmy sortują obiekty wedle podanej własności obiektu. | TODO | Xh | 30 |
+| Inkrement zawiera implementację elelementów rejestru produktu o wartości 7 BV - Jako użytkownik mogę posortować zbiór danych w postaci listy obiektów za pomocą konkretnych algorytmów sortujących, porównując ich czasy wykonania. Algorytmy sortują obiekty wedle podanej własności obiektu. | TODO | 10h | 30 |
 | Wdrożenie akcji naprawczych było monitorowane (np. pojawiły się zadania w sprint backlogu) - publikowanie artefaktów jar | TODO | Xh | 10 |
 | Punkty uzyskane na bazie Sprint Backlog #1 | DONE | 0h | 105 |
 | Przeniesiono do rejestru sprintu elementy rej. produktu, które mają być zrealizowane w sprincie | DONE | 1h | 10 |
